@@ -2,7 +2,7 @@
     <sys_app action="INSERT_OR_UPDATE">
         <active>true</active>
         <can_edit_in_studio>true</can_edit_in_studio>
-        <enforce_license>none</enforce_license>
+        <enforce_license>log</enforce_license>
         <guided_setup_guid/>
         <hide_on_ui>false</hide_on_ui>
         <ide_created/>
@@ -17,24 +17,26 @@
         <menu/>
         <name>Doom WORK IN PROGRESS</name>
         <package_json/>
+        <package_resolver_version/>
         <private>false</private>
         <restrict_table_access>false</restrict_table_access>
         <runtime_access_tracking/>
         <scope>x_snc_doom</scope>
         <scoped_administration>false</scoped_administration>
         <short_description>The ServiceNow app the world has been waiting for like hell</short_description>
+        <sn_managed>false</sn_managed>
         <source>x_snc_doom</source>
         <store_correlation_id/>
         <store_url/>
         <subscription_entitlement/>
         <sys_class_name>sys_app</sys_class_name>
         <sys_code/>
-        <sys_created_by/>
-        <sys_created_on/>
+        <sys_created_by>system</sys_created_by>
+        <sys_created_on>2026-05-08 11:39:13</sys_created_on>
         <sys_id>fd8c8ddb931d6610ae97b4aa6aba1095</sys_id>
-        <sys_mod_count>4</sys_mod_count>
+        <sys_mod_count>6</sys_mod_count>
         <sys_updated_by>admin</sys_updated_by>
-        <sys_updated_on>2025-05-18 12:38:56</sys_updated_on>
+        <sys_updated_on>2026-12-02 15:20:22</sys_updated_on>
         <template/>
         <trackable>true</trackable>
         <uninstall_blocked>false</uninstall_blocked>
@@ -44,10 +46,11 @@
         <version>1.1.0</version>
         <x_snc_devtools_documentation_url>https://www.wildgrube.com/servicenow-doom</x_snc_devtools_documentation_url>
         <x_snc_devtools_maintainer>Sascha Wildgrube</x_snc_devtools_maintainer>
-        <x_snc_devtools_maintainer_email>sascha.wildgrube@servicenow.com</x_snc_devtools_maintainer_email>
+        <x_snc_devtools_maintainer_email>sascha@wildgrube.com</x_snc_devtools_maintainer_email>
         <x_snc_devtools_repo_url>https://github.com/saschawildgrube/servicenow-doom.git</x_snc_devtools_repo_url>
         <x_snc_devtools_showstopper>false</x_snc_devtools_showstopper>
         <x_snc_devtools_showstopper_details/>
+        <x_snc_devtools_type>entertainment</x_snc_devtools_type>
         <x_snc_wildgrubelab_test/>
         <x_snc_wildgrubelab_test2/>
     </sys_app>

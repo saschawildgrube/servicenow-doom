@@ -4,6 +4,7 @@
         <can_delegate>true</can_delegate>
         <description>A fortunate user that can play Doom on the ServiceNow platform. Lucky son of a bitch! </description>
         <elevated_privilege>false</elevated_privilege>
+        <federated_id>typJUhJ4wVLaQ433dzEKt+gZGj0fJN8YRqG2yb+CSdA=</federated_id>
         <grantable>true</grantable>
         <includes_roles/>
         <name>x_snc_doom.player</name>
